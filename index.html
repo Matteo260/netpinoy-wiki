@@ -8,14 +8,15 @@
 </head>
 <body>
 <header><div class="w top">
-<a class="logo" href="#home">Net<span>Pinoy</span> Wiki</a>
-<nav><a href="#home">Entries</a><a href="#rules">Patakaran</a><a href="#correction">Correction</a><a href="#submit">Mag-suggest</a>
-<a href="#home" id="th" style="cursor:pointer">◐</a></nav>
+<a class="logo" href="#home" aria-label="NetPinoy Wiki, home">Net<span>Pinoy</span> Wiki</a>
+<nav aria-label="Pangunahing menu"><a href="#home" data-r="home">Entries</a><a href="#rules" data-r="rules">Patakaran</a><a href="#correction" data-r="correction">Correction</a><a href="#submit" data-r="submit">Mag-suggest</a>
+<button type="button" class="g" id="th" aria-label="Palitan ang light/dark mode" title="Light/Dark">◐</button></nav>
 </div></header>
-<main class="w" id="app"></main>
-<footer><div class="w">Ang NetPinoy Wiki ay hindi harassment platform. Facts at public na impormasyon lang, may source ang bawat claim. Ang mga entry sa ngayon ay <b>kathang-isip na sample</b> lang para sa template. Palitan ang DATA sa code ng totoong entries na may source.</div></footer>
+<main class="w" id="app" tabindex="-1"></main>
+<footer><div class="w">Ang NetPinoy Wiki ay hindi harassment platform. Facts at public na impormasyon lang, may source ang bawat claim.</div></footer>
 
 <script src="data.js"></script>
+<noscript><div class="w"><p>Kailangan ng JavaScript para gumana ang site na ito.</p></div></noscript>
 <script src="app.js"></script>
 </body>
 </html>
